@@ -1,0 +1,2 @@
+sample_id	r1	r2	ont	genome_size_bp	flye_read_type	control_ref	hifi
+test01	short_reads/test01/illumina_f.fq	short_reads/test01/illumina_r.fq	long_reads/test01/minion_2d.fq	4600000	nano-raw	NC_001422.1.fasta

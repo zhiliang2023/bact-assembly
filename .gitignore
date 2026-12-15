@@ -1,0 +1,99 @@
+# Local data and workflow outputs
+/data/*
+!/data/.gitkeep
+/data_processed/*
+!/data_processed/.gitkeep
+/results/*
+!/results/.gitkeep
+/logs/*
+!/logs/.gitkeep
+
+# Reference resources
+/refs/*
+!/refs/databases/
+/refs/databases/*
+!/refs/databases/.gitkeep
+
+# Local documentation
+/docs/
+
+# Local sessions and interpreter caches
+.DS_Store
+.Rhistory
+.Ruserdata
+.Rproj.user/
+__pycache__/
+*.py[cod]
+
+# Research files outside the managed data directories
+*.fa
+*.fa.gz
+*.fas
+*.fas.gz
+*.fasta
+*.fasta.gz
+*.fna
+*.fna.gz
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+
+# Local output and working files
+*.faa
+*.gff3
+*.gbff
+.RData
+.RDataTmp*
+Rplots.pdf
+.venv/
+.pytest_cache/
+
+# Private materials
+/private/
+
+# Local exports
+/*.pdf
+*.xlsx
+*.docx
+~$*
+/output/
+/metadata/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.Renviron
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Local editor state, backups and logs
+.vscode/
+.idea/
+._*
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier
+*.swp
+*.swo
+*.rej
+*~
+*.bak
+*.tmp
+*.orig
+*.log
+nohup.out
+
+# Reviewed repository assets
+!/refs/NC_001422.1.fasta
